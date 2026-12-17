@@ -9,7 +9,8 @@ The Sprichst launch page ("Learn German by speaking it"), built in Flutter for w
 | Launch website (main) | https://sprichstweb.web.app |
 | Same website, Firebase default domain | https://sprichstweb.firebaseapp.com |
 | Public legal pages (privacy policy URL for the stores) | https://sprichstweb.web.app/legal/ |
-| Web app (Sprichst in the browser) | https://sprichst-74bed.web.app |
+| Web app (Sprichst in the browser) | https://sprichst.app (also https://sprichst.de, https://sprichst.eu and https://sprichst-74bed.web.app) |
+| Android app | https://play.google.com/store/apps/details?id=com.sprichst.app |
 | Source code (this repo) | https://github.com/Sripathiyadav/Sprichst_Launch_web |
 | Main app repository | https://github.com/Sripathiyadav/Sprichst |
 | Developer portfolio | https://sripathiyadavportfolio.netlify.app |
@@ -32,9 +33,9 @@ Provider details (required for Germany) are in the Impressum at https://sprichst
 ## Status
 
 - Website: live.
-- Web app: live at https://sprichst-74bed.web.app.
-- Android: closed testing on Google Play. Testers are added by request; DM with the Gmail address used for Google Play.
-- iOS and macOS: coming soon.
+- Web app: live at https://sprichst.app.
+- Android: live on Google Play: https://play.google.com/store/apps/details?id=com.sprichst.app
+- iOS: next, through TestFlight. macOS: coming soon.
 
 ## Languages
 
