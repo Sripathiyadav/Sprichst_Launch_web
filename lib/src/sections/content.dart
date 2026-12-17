@@ -726,7 +726,7 @@ class DownloadSection extends StatelessWidget {
     final cols = _cols(context, wide: 4, medium: 2);
     // (title, body, button, link once released)
     final targets = <(String, String, String, String?)>[
-      ('Android', l.dlAndroidBody, 'Google Play', null),
+      ('Android', l.dlAndroidBody, 'Google Play', playStoreUrl),
       (l.dlIosTitle, l.dlIosBody, 'App Store', null),
       (l.dlWebTitle, l.dlWebBody, l.dlWebButton, webAppUrl),
       ('macOS', l.dlMacBody, 'Mac App Store', null),

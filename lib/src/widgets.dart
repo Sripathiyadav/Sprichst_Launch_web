@@ -12,7 +12,8 @@ const repoUrl = 'https://github.com/Sripathiyadav/Sprichst';
 const issuesUrl = 'https://github.com/Sripathiyadav/Sprichst/issues';
 const profileUrl = 'https://github.com/Sripathiyadav';
 const portfolioUrl = 'https://sripathiyadavportfolio.netlify.app';
-const webAppUrl = 'https://sprichst-74bed.web.app';
+const webAppUrl = 'https://sprichst.app';
+const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.sprichst.app';
 const contactEmail = 'sripathiyadav66@gmail.com';
 
 Future<void> openUrl(String url) => launchUrl(Uri.parse(url), webOnlyWindowName: '_blank');
